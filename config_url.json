@@ -1,0 +1,9 @@
+{
+  "base_url": "https://medicamentos.mvsites.com.br",
+  "description": "Arquivo de configuração para definir a URL base do sistema. Altere apenas se necessário.",
+  "alternatives": [
+    "https://medicamentos.mvsites.com.br",
+    "http://medicamentos.mvsites.com.br",
+    "http://localhost"
+  ]
+}

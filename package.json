@@ -1,0 +1,30 @@
+{
+  "name": "sistema-lembrete-medicamentos",
+  "version": "1.0.0",
+  "description": "Sistema completo de lembrete de medicamentos com PHP e WhatsApp Web",
+  "main": "whatsapp.js",
+  "scripts": {
+    "start": "node whatsapp.js",
+    "install-whatsapp": "npm install whatsapp-web.js qrcode-terminal",
+    "test-whatsapp": "node test-whatsapp.js"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.33.2"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "keywords": [
+    "medicamentos",
+    "lembrete",
+    "whatsapp",
+    "php",
+    "saude"
+  ],
+  "author": "Sistema de Medicamentos",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

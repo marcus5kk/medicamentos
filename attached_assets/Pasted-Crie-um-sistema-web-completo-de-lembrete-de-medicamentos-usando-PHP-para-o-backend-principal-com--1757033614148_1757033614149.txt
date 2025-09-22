@@ -1,0 +1,47 @@
+Crie um sistema web completo de lembrete de medicamentos usando *PHP* para o backend principal, com *Node.js opcional* para envio de mensagens automáticas via *WhatsApp Web* (sem APIs pagas). O sistema deve ter:
+
+1. *Estrutura de arquivos principal:*
+   - index.php (página inicial)
+   - login.php (login simples: usuário + senha)
+   - register.php (para novos usuários se cadastrarem)
+   - painel_admin.php (painel administrativo com login fixo: usuário = "admin", senha = "admin")
+   - cadastro_medicamentos.php (formulário para cadastrar medicamentos)
+
+2. *Funcionalidades do usuário:*
+   - Cadastro e login simples de usuários (usuário + senha, sem autenticação em múltiplos fatores)
+   - Cadastro de medicamentos:
+       - Nome do medicamento
+       - Tipo (contínuo ou apenas um período)
+       - Dosagem / quantidade
+       - Horário(s) de uso
+   - Controle de estoque:
+       - Sistema avisa quando os últimos medicamentos estão acabando
+   - Recebimento de mensagens automáticas via *WhatsApp Web* lembrando de tomar os medicamentos nos horários cadastrados
+
+3. *Funcionalidades do painel admin:*
+   - Login fixo: usuário = "admin", senha = "admin"
+   - Conectar e autenticar uma conta do WhatsApp Web
+   - Visualizar todos os usuários cadastrados
+   - Visualizar quais medicamentos cada usuário cadastrou
+   - Visualizar quantidade de estoque restante
+
+4. *Banco de dados:*
+   - Usar *PostgreSQL* como principal, mas compatível também com *MySQL*
+   - Estrutura mínima com tabelas para:
+       - Usuários
+       - Medicamentos
+       - Horários de uso
+       - Controle de estoque
+       - Histórico de mensagens enviadas
+
+5. *Formulários e validação:*
+   - Formulário de cadastro de medicamentos com validação de campos obrigatórios
+   - Formulário de cadastro de usuário com senha criptografada
+   - Formulário de login simples com verificação de usuário e senha
+
+6. *Extras:*
+   - Mensagens automáticas via *WhatsApp Web*, enviadas nos horários corretos
+   - Sistema modular e comentado para facilitar manutenção
+   - Interface simples, limpa e responsiva
+   - Node.js opcional apenas para envio de mensagens via WhatsApp Web
+   - Código pronto para um *MVP funcional*, compatível com PostgreSQL e MySQL
